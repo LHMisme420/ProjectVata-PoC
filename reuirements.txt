@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+xgboost
+tree-sitter
+tree-sitter-python  # Add tree-sitter-javascript, etc. for other langs
+transformers         # For CodeBERT / perplexity
+torch                # Needed for transformers
+tqdm
+streamlit            # Optional for quick web demo
